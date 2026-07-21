@@ -1,0 +1,93 @@
+@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/wght.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5/wght.css');
+
+:root {
+  --hextra-font-sans: "Inter Variable", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  --hextra-font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Typography */
+body {
+  font-family: var(--hextra-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.content {
+  font-size: 1.05rem;
+  color: #374151;
+}
+
+.dark .content {
+  color: #d1d5db;
+}
+
+.content a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: all 0.2s ease;
+}
+
+.hextra-sidebar-container {
+  font-size: 0.95rem;
+}
+
+/* Analogy callout boxes */
+.analogy-box {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-left: 4px solid #f59e0b;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.dark .analogy-box {
+  background: linear-gradient(135deg, rgba(120,90,10,0.25) 0%, rgba(120,90,10,0.12) 100%);
+  border-left-color: #f59e0b;
+}
+.analogy-box .analogy-title {
+  font-weight: 700;
+  color: #92400e;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+.dark .analogy-box .analogy-title {
+  color: #fbbf24;
+}
+
+/* Key formula boxes */
+.formula-box {
+  background: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.dark .formula-box {
+  background: rgba(59,130,246,0.1);
+}
+
+/* SVG diagram containers */
+.diagram {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+  overflow-x: auto;
+}
+.diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Custom primary colors */
+:root {
+  --primary-hue: 217;
+  --primary-saturation: 91%;
+  --primary-lightness: 60%;
+}
